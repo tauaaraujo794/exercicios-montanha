@@ -1,5 +1,8 @@
 import java.util.Scanner;
 
+// Nome: Tauã Araújo
+// Matrícula: 1261930596
+
 public class Exercicio04 {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
