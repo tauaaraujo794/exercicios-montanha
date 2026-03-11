@@ -7,7 +7,7 @@ public class Exercicio03 {
     public static void main(String[] args) {
         Scanner leitor = new Scanner(System.in);
 
-        final double COTACAO = 4.95;
+        final double COTACAO = 5.2;
 
         System.out.print("Digite o valor em dólar: ");
         double dolar = leitor.nextDouble();
